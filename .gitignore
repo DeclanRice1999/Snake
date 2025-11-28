@@ -1,0 +1,10 @@
+# NetBeans build
+/build/
+/dist/
+
+# NetBeans private config
+/nbproject/private/
+
+# OS junk
+.DS_Store
+Thumbs.db
